@@ -5,21 +5,21 @@
 	<Property Name="NI.Lib.Version" Type="Str">1.0.0.0</Property>
 	<Property Name="NI.SortType" Type="Int">3</Property>
 	<Item Name="subvi" Type="Folder">
-		<Item Name="Error Converter (ErrCode or Status).vi" Type="VI" URL="/&lt;instrlib&gt;/PCAN/PCANBasic_x86/subvi/Error Converter (ErrCode or Status).vi"/>
+		<Item Name="Error Converter (ErrCode or Status).vi" Type="VI" URL="../subvi/Error Converter (ErrCode or Status).vi"/>
 		<Item Name="Error Converter (ErrCode or Status) WRITE.vi" Type="VI" URL="/&lt;instrlib&gt;/PCAN/PCANBasic_x86/subvi/Error Converter (ErrCode or Status) WRITE.vi"/>
 	</Item>
-	<Item Name="CAN Filter Messages.vi" Type="VI" URL="/&lt;instrlib&gt;/PCAN/PCANBasic_x86/VIs/CAN Filter Messages.vi"/>
-	<Item Name="CAN Get Attached Channel Info.vi" Type="VI" URL="/&lt;instrlib&gt;/PCAN/PCANBasic_x86/VIs/CAN Get Attached Channel Info.vi"/>
-	<Item Name="CAN Get Error Text.vi" Type="VI" URL="/&lt;instrlib&gt;/PCAN/PCANBasic_x86/VIs/CAN Get Error Text.vi"/>
+	<Item Name="CAN Filter Messages.vi" Type="VI" URL="../VIs/CAN Filter Messages.vi"/>
+	<Item Name="CAN Get Attached Channel Info.vi" Type="VI" URL="../VIs/CAN Get Attached Channel Info.vi"/>
+	<Item Name="CAN Get Error Text.vi" Type="VI" URL="../VIs/CAN Get Error Text.vi"/>
 	<Item Name="CAN Get Status.vi" Type="VI" URL="/&lt;instrlib&gt;/PCAN/PCANBasic_x86/VIs/CAN Get Status.vi"/>
 	<Item Name="CAN Get Value.vi" Type="VI" URL="/&lt;instrlib&gt;/PCAN/PCANBasic_x86/VIs/CAN Get Value.vi"/>
 	<Item Name="CAN Initialize FD.vi" Type="VI" URL="/&lt;instrlib&gt;/PCAN/PCANBasic_x86/VIs/CAN Initialize FD.vi"/>
-	<Item Name="CAN Initialize.vi" Type="VI" URL="/&lt;instrlib&gt;/PCAN/PCANBasic_x86/VIs/CAN Initialize.vi"/>
+	<Item Name="CAN Initialize.vi" Type="VI" URL="../VIs/CAN Initialize.vi"/>
 	<Item Name="CAN Look Up Channel.vi" Type="VI" URL="/&lt;instrlib&gt;/PCAN/PCANBasic_x86/VIs/CAN Look Up Channel.vi"/>
 	<Item Name="CAN Read.vi" Type="VI" URL="/&lt;instrlib&gt;/PCAN/PCANBasic_x86/VIs/CAN Read.vi"/>
 	<Item Name="CAN Reset.vi" Type="VI" URL="/&lt;instrlib&gt;/PCAN/PCANBasic_x86/VIs/CAN Reset.vi"/>
-	<Item Name="CAN Set Value.vi" Type="VI" URL="/&lt;instrlib&gt;/PCAN/PCANBasic_x86/VIs/CAN Set Value.vi"/>
-	<Item Name="CAN Uninitialize.vi" Type="VI" URL="/&lt;instrlib&gt;/PCAN/PCANBasic_x86/VIs/CAN Uninitialize.vi"/>
+	<Item Name="CAN Set Value.vi" Type="VI" URL="../VIs/CAN Set Value.vi"/>
+	<Item Name="CAN Uninitialize.vi" Type="VI" URL="../VIs/CAN Uninitialize.vi"/>
 	<Item Name="CAN Write FD.vi" Type="VI" URL="/&lt;instrlib&gt;/PCAN/PCANBasic_x86/VIs/CAN Write FD.vi"/>
 	<Item Name="CAN Write.vi" Type="VI" URL="/&lt;instrlib&gt;/PCAN/PCANBasic_x86/VIs/CAN Write.vi"/>
 </Library>
